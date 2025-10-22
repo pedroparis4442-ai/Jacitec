@@ -1,4 +1,3 @@
-
 const tempoDisplay = document.getElementById('tempo');
 const iniciarPararBtn = document.getElementById('iniciarPararBtn');
 const reiniciarBtn = document.getElementById('reiniciar');
@@ -332,3 +331,38 @@ function mostrarRelatorio(consumo, tempoStr, atividade, onCloseCallback) {
     overlay.appendChild(card);
     document.body.appendChild(overlay);
 }
+
+// Abrir/fechar histórico em telas menores
+(function() {
+  const btn = document.getElementById('toggle-historico-btn');
+  const historico = document.getElementById('historico-container');
+  const slide = document.getElementById('cronometro-section');
+  if (!btn || !historico || !slide) return;
+
+  function toggleHistorico() {
+    const aberto = historico.classList.toggle('aberto');
+    btn.setAttribute('aria-expanded', aberto);
+    btn.textContent = aberto ? 'Fechar Histórico' : 'Mostrar Histórico';
+    if (aberto) {
+      slide.classList.add('historico-aberto');
+    } else {
+      slide.classList.remove('historico-aberto');
+    }
+  }
+
+  btn.addEventListener('click', toggleHistorico);
+
+  document.addEventListener('click', function(e) {
+    if (
+      window.innerWidth < 900 &&
+      historico.classList.contains('aberto') &&
+      !historico.contains(e.target) &&
+      e.target !== btn
+    ) {
+      historico.classList.remove('aberto');
+      btn.setAttribute('aria-expanded', false);
+      btn.textContent = 'Mostrar Histórico';
+      slide.classList.remove('historico-aberto');
+    }
+  });
+})();

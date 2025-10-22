@@ -17,6 +17,7 @@
     <main>
       <Spline
         scene="https://prod.spline.design/PnQzGlhA0f6-Mnq2/scene.splinecode" 
+        style="width:100%;max-width:100vw;min-width:0;display:block;"
       />
     </main>
 
@@ -28,11 +29,10 @@
                 <p>Use o cronômetro para medir o tempo gasto em atividades do dia a dia e descubra quanto de <em>água</em> você utiliza.</p>
             </header>
 
-            <main class="main-layout">
-                
-                <div class="cronometro">
+            <main class="main-layout" style="display:flex;flex-wrap:wrap;">
+                <div class="cronometro" style="width:100%;max-width:400px;margin:auto;">
                     <span id="tempo">00:00:00</span>
-                    <div class="botoes">
+                    <div class="botoes" style="display:flex;flex-direction:row;gap:1rem;">
                         <button id="iniciarPararBtn">Iniciar</button>
                         <button id="reiniciar" class="hidden">Reiniciar</button>
                         <button id="concluido" class="hidden">Concluído</button>
@@ -48,21 +48,19 @@
 
                     <div id="feedback-consumo" class="hidden">
                         <p id="consumo-atual">Consumo: 0.00 litros</p>
-                        <div class="barra-container">
+                        <div class="barra-container" style="width:100%;max-width:300px;">
                             <div id="barra-progresso"></div>
                         </div>
                         <p id="aviso-tempo" class="hidden">Você ultrapassou o limite recomendado! O gasto de água que você teve é muito maior que o consumo de água de muitos países no mundo!</p>
                     </div>
                 </div>
 
-                <aside id="historico-container" class="hidden">
+                <button id="toggle-historico-btn" aria-controls="historico-container" aria-expanded="false">Mostrar Histórico</button>
+                <aside id="historico-container" class="hidden" style="width:100%;max-width:400px;margin:auto;">
                     <h4>Histórico de Atividades</h4>
-                    <ul id="historico-lista">
-                        </ul>
+                    <ul id="historico-lista"></ul>
                 </aside>
-                
             </main>
-
         </div>
     </section>
 
@@ -72,7 +70,7 @@
             <p>O projeto <strong>"A Economia de <em>Água</em> no Dia a Dia"</strong> busca conscientizar as pessoas sobre seus hábitos de consumo de <em>água</em>, mostrando o quanto é gasto em atividades simples do cotidiano.</p>
             <p>Com este cronômetro, você pode visualizar em tempo real o volume de <em>água</em> gasto e comparar com outras atividades.</p>
             <nav>
-                <a href="comparacao.html">Comparação</a>
+                <a href="comparacao.html">Dados sobre o consumo de água</a>
             </nav>
         </div>
     </section>
