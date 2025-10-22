@@ -1,0 +1,167 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.liquid-ether-container {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    color: #222;
+    scroll-behavior: smooth;
+}
+
+/* --- ESTRUTURA DA SEÇÃO --- */
+/* Removido o scroll-snap e height 100vh para permitir rolagem */
+.slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    padding: 60px 0; /* Adiciona padding no topo e embaixo */
+    min-height: 100vh; /* Garante que a página ocupe pelo menos a tela inteira */
+}
+
+/* --- CONTAINER PRINCIPAL --- */
+.container {
+    width: 100%;
+    max-width: 900px;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* --- HEADER (Estilo da index.html) --- */
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 10px;
+}
+
+header h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #0066ff;
+    margin-bottom: 15px;
+}
+
+header p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto 10px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0066ff;
+    font-weight: 600;
+    margin: 0 12px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #0044cc;
+}
+
+/* --- CONTEÚDO PRINCIPAL (MAIN) --- */
+main {
+    text-align: left; /* Alinha o texto das seções à esquerda */
+    width: 100%;
+    margin-top: 30px;
+}
+
+main h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #0066ff; /* Cor do h2 do index */
+    margin-top: 30px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid rgba(0, 102, 255, 0.2);
+    padding-bottom: 5px;
+}
+
+main p {
+    color: #444;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* --- ESTILOS DE TABELA (Novo) --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    font-size: 0.9em;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08); /* Sombra suave */
+    border-radius: 8px; /* Cantos arredondados */
+    overflow: hidden; /* Necessário para o border-radius no <thead> */
+}
+
+thead tr {
+    background-color: #0066ff; /* Cor principal do tema */
+    color: #ffffff;
+    text-align: left;
+    font-weight: 600;
+}
+
+th, td {
+    padding: 14px 18px; /* Mais espaço interno */
+    border: 1px solid #e0e0e0; /* Borda mais suave */
+}
+
+tbody tr:nth-of-type(even) {
+    background-color: #f9f9f9; /* Cor de fundo alternada */
+}
+
+tbody tr:hover {
+    background-color: #eef6ff; /* Cor de hover */
+    cursor: default;
+}
+
+caption {
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 10px 0;
+    caption-side: top;
+    text-align: left;
+    color: #333;
+    margin-top: 15px;
+}
+
+/* Responsividade para tabelas em telas pequenas */
+@media (max-width: 768px) {
+    /* Força a tabela a não ser maior que a tela e permite rolagem horizontal */
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    main h2 {
+        font-size: 1.3rem;
+    }
+}

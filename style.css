@@ -1,0 +1,423 @@
+/* --- FONTES E RESET --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    color: #222;
+    scroll-behavior: smooth;
+}
+
+.slide {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    scroll-snap-align: start;
+    position: relative;
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 40px;
+    font-size: 1rem;
+    color: #0066ff;
+    opacity: 0.7;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(8px); }
+}
+
+/* --- CONTAINER PRINCIPAL --- */
+.container {
+    width: 100%;
+    max-width: 900px;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* --- HEADER --- */
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 10px;
+}
+
+header h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #0066ff;
+    margin-bottom: 15px;
+}
+
+header p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto 10px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0066ff;
+    font-weight: 600;
+    margin: 0 12px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #0044cc;
+}
+
+/* --- SEGUNDA SEÇÃO (INFORMAÇÕES) --- */
+.info-section {
+    background: linear-gradient(to bottom, white 0%, #b8cfff 40%, #007998 100%);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 80px 20px;
+    font-size: 40px;
+}
+
+.info-section h2 {
+    color: #0066ff;
+    margin-bottom: 20px;
+    padding-bottom: 100px;
+}
+
+.info-section p {
+    max-width: 700px;
+    margin: 0 auto 20px;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+.info-section nav a {
+    margin: 0 15px;
+    font-size: 20px;
+    color: #002775;
+}
+
+.info-section nav a:hover {
+    color: #004fa3;
+}
+
+/* --- TIMER --- */
+.cronometro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    margin: 60px 0 50px;
+}
+
+#tempo {
+    width: 260px;
+    height: 260px;
+    border: 6px solid rgba(0, 102, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #0066ff;
+    background-color: rgba(0, 102, 255, 0.04);
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    padding: 140px;
+}
+
+/* --- BOTÕES --- */
+button {
+    padding: 14px 35px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+#iniciarPararBtn {
+    background-color: #0066ff;
+    color: white;
+    box-shadow: 0 6px 14px rgba(0,102,255,0.3);
+}
+
+#iniciarPararBtn:hover {
+    background-color: #0050cc;
+}
+
+#reiniciar {
+    background-color: #e53935;
+    color: white;
+    box-shadow: 0 6px 14px rgba(229,57,53,0.3);
+}
+
+#reiniciar:hover {
+    background-color: #c62828;
+}
+
+#concluido {
+    background-color: #28a745;
+    color: white;
+    box-shadow: 0 6px 14px rgba(40,167,69,0.3);
+}
+
+#concluido:hover {
+    background-color: #218838;
+}
+
+/* --- OPÇÕES DE ATIVIDADE --- */
+.opcoes {
+    background-color: #f9f9f9;
+    border: 1px dashed #ccc;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.opcoes h4 {
+    color: #111;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.opcoes button {
+    display: block;
+    width: 100%;
+    background-color: #0066ff;
+    color: white;
+    margin-top: 10px;
+    font-size: 1rem;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.opcoes button:hover {
+    background-color: #0050cc;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* --- BARRA DE CONSUMO --- */
+#feedback-consumo {
+    margin-top: 20px;
+    width: 100%;
+    max-width: 500px;
+}
+
+#consumo-atual {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 10px;
+}
+
+.barra-container {
+    width: 100%;
+    height: 20px;
+    background-color: #eee;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#barra-progresso {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #0066ff, #00c2ff);
+    border-radius: 10px;
+    transition: width 0.4s ease-in-out;
+}
+
+/* --- TEXTO FINAL --- */
+main p {
+    color: #444;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto 15px;
+}
+/* --- parte de consientização --- */
+
+.concientizar {
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh;
+    background: 
+        linear-gradient(
+            to bottom,
+            #007998 0%, 
+            rgba(0, 60, 90, 0.8) 40%, 
+            rgba(0, 0, 0, 0.3) 70%, 
+            rgba(0, 0, 0, 0.2) 100% 
+        ),
+        url('oceano.jpeg');
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 0;
+    transition: background 0.5s ease-in-out;
+    box-shadow: 10px 10px 10px #00111a94;
+}
+.concientizar .texto {
+    font-size: 1.7rem;
+    line-height: 1.6;
+    width: 550px;
+    height: 550px;
+    border-radius: 50%; 
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 5px solid #00bfff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+
+/* --- LAYOUT DO MAIN E HISTÓRICO (ADICIONADO) --- */
+
+/* 1. Define o 'main' como um container flexível */
+.main-layout {
+    display: flex;
+    flex-direction: row; /* Lado a lado por padrão */
+    justify-content: center; /* <-- CORREÇÃO APLICADA AQUI */
+    align-items: flex-start; /* Alinha os itens pelo topo */
+    gap: 40px; /* Espaço entre o cronômetro e o histórico */
+    width: 100%;
+}
+
+/* 2. Ajusta o cronômetro para não ocupar a tela inteira */
+.cronometro {
+    flex-basis: 500px; /* Largura principal */
+    flex-shrink: 0;
+    flex-grow: 0;
+    margin: 0px 0 0px; /* Mantém sua margem original */
+}
+
+/* 3. Estiliza o novo container do histórico */
+#historico-container {
+    flex-basis: 320px; /* Largura do histórico */
+    flex-shrink: 0;
+    margin-top: 60px;
+    background-color: #f9f9f9;
+    border: 1px dashed #ccc;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+    position: absolute;
+    right: 25px;
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.507);
+}
+#historico-container {
+  transition: transform 0.3s ease;
+}
+
+#historico-container:hover {
+  transform: scale(1.05);
+}
+
+#historico-container h4 {
+    color: #111;
+    font-weight: 600;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #0066ff;
+    padding-bottom: 5px;
+}
+
+/* 4. Estiliza a lista de itens do histórico */
+#historico-lista {
+    list-style: none;
+    padding: 0;
+    max-height: 400px; /* Adiciona uma barra de rolagem se a lista ficar muito grande */
+    overflow-y: auto;
+}
+
+#historico-lista li {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+#historico-lista li strong {
+    display: block;
+    color: #0066ff;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+#historico-lista li p {
+    font-size: 0.9rem;
+    color: #333;
+    margin: 4px 0 0;
+    line-height: 1.4;
+    /* Remove a regra 'max-width' para usar o espaço do 'aside' */
+}
+
+/* 5. Responsividade: Faz o layout voltar a ser vertical em telas pequenas */
+@media (max-width: 899px) { /* <-- CORREÇÃO APLICADA AQUI */
+    .main-layout {
+        flex-direction: column; /* Empilha verticalmente */
+        align-items: center;
+        gap: 20px;
+    }
+    
+    .cronometro {
+        margin-bottom: 20px;
+        margin-top: 30px; /* Ajuste para telas menores */
+    }
+
+    #historico-container {
+        margin-top: 0;
+        width: 100%;
+        max-width: 500px; /* Mesma largura do cronômetro */
+    }
+}
+
+/* --- ESTILO PARA O AVISO DE TEMPO --- */
+#aviso-tempo {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #c62828; /* Um tom de vermelho escuro */
+    background-color: rgba(229, 57, 53, 0.08);
+    border: 1px dashed #e53935;
+    border-radius: 8px;
+    padding: 12px;
+    margin-top: 20px;
+    line-height: 1.5;
+}

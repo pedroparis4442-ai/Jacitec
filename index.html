@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cronômetro e comparação de atividades que utilizam água, com sugestões para economizar.">
+    <meta name="authors" content="Pedro Henrique, Rafael, Daniel, Augusto, Murilo">
+    <title>Economia de Água no Dia a Dia</title>
+
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head> 
+<body>
+    
+    <main>
+      <Spline
+        scene="https://prod.spline.design/PnQzGlhA0f6-Mnq2/scene.splinecode" 
+      />
+    </main>
+
+    <section class="slide" id="cronometro-section">
+        <div class="container">
+            <header>
+                <h1>A Economia de <em>Água</em> no Dia a Dia</h1>
+                <h2>Calcule o consumo em tempo real</h2>
+                <p>Use o cronômetro para medir o tempo gasto em atividades do dia a dia e descubra quanto de <em>água</em> você utiliza.</p>
+            </header>
+
+            <main class="main-layout">
+                
+                <div class="cronometro">
+                    <span id="tempo">00:00:00</span>
+                    <div class="botoes">
+                        <button id="iniciarPararBtn">Iniciar</button>
+                        <button id="reiniciar" class="hidden">Reiniciar</button>
+                        <button id="concluido" class="hidden">Concluído</button>
+                    </div>
+
+                    <div id="opcoes-calculo" class="opcoes hidden">
+                        <h4>Qual atividade você vai cronometrar?</h4>
+                        <button data-vazao="6" data-max="60">Tomar Banho (Chuveiro Elétrico)</button>
+                        <button data-vazao="8" data-max="80">Lavar a Louça</button>
+                        <button data-vazao="7" data-max="7">Lavar as Mãos</button>
+                        <button data-vazao="2" data-max="2">Escovar os Dentes</button>
+                    </div>
+
+                    <div id="feedback-consumo" class="hidden">
+                        <p id="consumo-atual">Consumo: 0.00 litros</p>
+                        <div class="barra-container">
+                            <div id="barra-progresso"></div>
+                        </div>
+                        <p id="aviso-tempo" class="hidden">Você ultrapassou o limite recomendado! O gasto de água que você teve é muito maior que o consumo de água de muitos países no mundo!</p>
+                    </div>
+                </div>
+
+                <aside id="historico-container" class="hidden">
+                    <h4>Histórico de Atividades</h4>
+                    <ul id="historico-lista">
+                        </ul>
+                </aside>
+                
+            </main>
+
+        </div>
+    </section>
+
+    <section class="slide info-section" id="info">
+        <div class="container">
+            <h2>Sobre o Projeto</h2>
+            <p>O projeto <strong>"A Economia de <em>Água</em> no Dia a Dia"</strong> busca conscientizar as pessoas sobre seus hábitos de consumo de <em>água</em>, mostrando o quanto é gasto em atividades simples do cotidiano.</p>
+            <p>Com este cronômetro, você pode visualizar em tempo real o volume de <em>água</em> gasto e comparar com outras atividades.</p>
+            <nav>
+                <a href="comparacao.html">Comparação</a>
+            </nav>
+        </div>
+    </section>
+    
+    <section class="slide concientizar">
+        <div class="texto">
+            <p>"O problema com a água é que a escassez não aparece até o final. Você pode continuar bombeando de forma insustentável até o dia em que acabar." — Lester R. Brown</p>
+        </div>
+    </section>
+</body>
+</html>
